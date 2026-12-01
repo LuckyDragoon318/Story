@@ -13,12 +13,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "Templates/HTML Embed.md",
+                "file": "LSSU.md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "HTML Embed"
+              "title": "LSSU"
             }
           }
         ]
@@ -192,6 +192,7 @@
   },
   "active": "bf41312393f96d75",
   "lastOpenFiles": [
+    "Templates/HTML Embed.md",
     "Juptier.md",
     "LSSU.md",
     "PC List.md",
@@ -202,7 +203,6 @@
     "Other Random Shit/Twilight Town Mall Media.md",
     "Other Random Shit/Network Switch.md",
     "Gryffindor 60343 Presentation.md",
-    "Templates/HTML Embed.md",
     "README.md",
     "Other Random Shit/Treasure Island.md",
     "Other Random Shit/enterprise.md",
