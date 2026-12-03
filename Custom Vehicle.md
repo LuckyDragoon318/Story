@@ -1,0 +1,50 @@
+- Needs to follow all street legality requirements
+	- DOT approved glass
+	- all aux systems run on 12v DC power
+	- All major parts need serial number documentation with receipts 
+	- Windshield wipers, defroster
+	- Parking Brake
+	- Bumpers
+	- side and rearview mirrors
+
+- topics to research
+	- Suspension
+		- roll center
+		- scrub radius
+		- ackermann steering
+			- VSUSP
+	- Automotive wiring
+	- Possibility of 4 separate drive motors? 
+		- Fallback to (2) AWD or (1) RWD
+	- What does the vehicle need?
+		- Seating
+		- storage space
+		- feasibility of custom frame
+	- Is there a vehicle control system that isn't locked by the manufacturer?
+	- HVAC
+	- Powered steering
+	- Tires
+	- Braking
+	- CAN bus reasonability
+	- Is a custom frame possible?
+	- roll cage
+
+- Wants
+	- 2 person front seat, large trunk, rear door(?), single second row seat (or 2 fold down seats)
+	- Lots of space
+	- modularity in everything 
+		- 80/20 aluminum extrusion?
+	- Any permanent storage needs to be embedded in the frame
+	- Custom drivetrain 
+
+- DOT requirements
+	- Body Panels and skid plates
+	- AS1 Laminated glass
+	- Electric Windshield wipers
+	- 3 point retractable seatbelts (top bottom and waist I assume)
+	- High/low beam headlights, brake lights, license plate light, side markers, tail lights, reverse lights, turn signals (front and rear)
+	- Compliant seats
+	- horn
+	- backup camera ( Analog HD (AHD) seems best)
+
+- 

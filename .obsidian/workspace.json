@@ -11,10 +11,14 @@
             "id": "0e39482fade46ed6",
             "type": "leaf",
             "state": {
-              "type": "empty",
-              "state": {},
+              "type": "markdown",
+              "state": {
+                "file": "Custom Vehicle.md",
+                "mode": "source",
+                "source": false
+              },
               "icon": "lucide-file",
-              "title": "New tab"
+              "title": "Custom Vehicle"
             }
           }
         ]
@@ -188,6 +192,7 @@
   },
   "active": "0e39482fade46ed6",
   "lastOpenFiles": [
+    "Custom Vehicle.md",
     "LSSU.md",
     "Templates/HTML Embed.md",
     "Juptier.md",
@@ -213,7 +218,6 @@
     "Directory/Research.md",
     "Research/Foaliation (Research).md",
     "Directory/Materials.md",
-    "Continent 3/Continent 3.md",
     "Misc. Notes/D&D Sessions",
     "Misc Notes",
     "Continent 3/Characters/Raenor Family/Raenor Family Tree.canvas",
