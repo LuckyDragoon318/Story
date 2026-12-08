@@ -27,12 +27,12 @@
             "state": {
               "type": "markdown",
               "state": {
-                "file": "FLL Competition Review.md",
+                "file": "College/LSSU Packing List (with pricing).md",
                 "mode": "source",
                 "source": false
               },
               "icon": "lucide-file",
-              "title": "FLL Competition Review"
+              "title": "LSSU Packing List (with pricing)"
             }
           }
         ],
@@ -207,8 +207,8 @@
   },
   "active": "ca269d6b745d88d3",
   "lastOpenFiles": [
-    "College/LSSU Packing List (with pricing).md",
     "FLL Competition Review.md",
+    "College/LSSU Packing List (with pricing).md",
     "College/LSSU.md",
     "README.md",
     "Story Stuff/Misc. Notes/Magic Paintings.md",
