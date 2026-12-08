@@ -34,9 +34,33 @@
               "icon": "lucide-file",
               "title": "LSSU Packing List (with pricing)"
             }
+          },
+          {
+            "id": "9ac5208df70846ef",
+            "type": "leaf",
+            "state": {
+              "type": "markdown",
+              "state": {
+                "file": "E3.md",
+                "mode": "source",
+                "source": false
+              },
+              "icon": "lucide-file",
+              "title": "E3"
+            }
+          },
+          {
+            "id": "b51601285cf06b27",
+            "type": "leaf",
+            "state": {
+              "type": "empty",
+              "state": {},
+              "icon": "lucide-file",
+              "title": "New tab"
+            }
           }
         ],
-        "currentTab": 1
+        "currentTab": 3
       }
     ],
     "direction": "vertical"
@@ -205,10 +229,11 @@
       "git-vault-sync:Git Vault Sync: Review changes & sync": false
     }
   },
-  "active": "ca269d6b745d88d3",
+  "active": "b51601285cf06b27",
   "lastOpenFiles": [
-    "FLL Competition Review.md",
+    "E3.md",
     "College/LSSU Packing List (with pricing).md",
+    "FLL Competition Review.md",
     "College/LSSU.md",
     "README.md",
     "Story Stuff/Misc. Notes/Magic Paintings.md",
@@ -234,7 +259,6 @@
     "Story Stuff/Species/Elves.md",
     "Other Random Shit/Common App. Essay.md",
     "East MB Seniors.md",
-    "Mods that contain AI.md",
     "Misc. Notes/D&D Sessions",
     "Story Stuff/Misc Notes",
     "Story Stuff/Continent 3/Characters/Raenor Family/Raenor Family Tree.canvas",
