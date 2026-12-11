@@ -1,5 +1,7 @@
-16
-Maple crunch 
+
+Maple crunch x1
 bird nest x 1
-long johns x3
-chocolate sprinkle x6
+Long Johns x4
+Chocolate sprinkle x6
+9 students
+4 coaches
