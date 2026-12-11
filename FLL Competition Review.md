@@ -21,4 +21,3 @@ What do we want to work on?
 	- Tree
 	- Rock
 - Innovation project models
-- 
