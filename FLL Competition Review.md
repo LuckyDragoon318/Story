@@ -11,13 +11,10 @@ Okay
 Bad
 - Goofing Around
 
-What do we want to work on?
+# What do we want to work on?
 - More missions
 - decorate poster
 - fix code
 - Speed up the robot
 - Focus on the robot a lot
-- Missions
-	- Tree
-	- Rock
 - Innovation project models
